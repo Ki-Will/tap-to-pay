@@ -121,6 +121,8 @@ while True:
     if time.ticks_diff(now, last_health_report) > HEALTH_INTERVAL:
         last_health_report = now
         import gc
+import utils.transport
+import utils.session
         health = {
             "status": "online",
             "ip": sta_if.ifconfig()[0],
